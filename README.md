@@ -76,6 +76,10 @@ Once this is set up, migrations need no extra action from you. The staging stage
 - Database password: generate one and save it straight away. CI needs it, and Supabase won't show it again.
 - Data API: leave it on. If offered, leave "automatically expose new tables" on too. Otherwise tables created by migrations aren't reachable from `supabase-js` without extra `GRANT`s. Every table has RLS, so this is safe.
 - Note the project ref (from the dashboard URL, `supabase.com/dashboard/project/<ref>`), the project URL (`https://<ref>.supabase.co`), and the publishable key (Project Settings → API Keys, `sb_publishable_...`). Nothing here needs the secret key.
+- push to staging
+  - npx supabase login
+  - npx supabase link --project-ref <ref>
+  - npx supabase db push --remote
 
 *GitHub.*
 
