@@ -1,0 +1,74 @@
+[
+  {
+    "id": 401752000,
+    "teams": [
+      {
+        "team": "Alabama",
+        "conference": "SEC",
+        "homeAway": "home",
+        "points": 45,
+        "categories": [
+          {
+            "name": "kicking",
+            "types": [
+              { "name": "FG", "athletes": [{ "id": "4870001", "name": "Kicker One", "stat": "2/3" }] },
+              { "name": "PCT", "athletes": [{ "id": "4870001", "name": "Kicker One", "stat": "66.7" }] },
+              { "name": "LONG", "athletes": [{ "id": "4870001", "name": "Kicker One", "stat": "47" }] },
+              {
+                "name": "XP",
+                "athletes": [
+                  { "id": "4870001", "name": "Kicker One", "stat": "5/5" },
+                  { "id": "-1", "name": " Team", "stat": "0/0" }
+                ]
+              },
+              { "name": "PTS", "athletes": [{ "id": "4870001", "name": "Kicker One", "stat": "11" }] }
+            ]
+          }
+        ]
+      },
+      {
+        "team": "Western Carolina",
+        "conference": "Southern",
+        "homeAway": "away",
+        "points": 3,
+        "categories": [
+          {
+            "name": "kicking",
+            "types": [
+              { "name": "FG", "athletes": [{ "id": "4870099", "name": "FCS Kicker", "stat": "1/1" }] },
+              { "name": "XP", "athletes": [{ "id": "4870099", "name": "FCS Kicker", "stat": "0/0" }] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 401752001,
+    "teams": [
+      {
+        "team": "Georgia",
+        "conference": "SEC",
+        "homeAway": "home",
+        "points": 14,
+        "categories": [
+          {
+            "name": "kicking",
+            "types": [
+              { "name": "FG", "athletes": [{ "id": "4870002", "name": "Kicker Two", "stat": "0/0" }] },
+              { "name": "LONG", "athletes": [{ "id": "4870002", "name": "Kicker Two", "stat": "0" }] },
+              { "name": "XP", "athletes": [{ "id": "4870002", "name": "Kicker Two", "stat": "2/2" }] }
+            ]
+          }
+        ]
+      },
+      {
+        "team": "Auburn",
+        "conference": "SEC",
+        "homeAway": "away",
+        "points": 0,
+        "categories": []
+      }
+    ]
+  }
+]
