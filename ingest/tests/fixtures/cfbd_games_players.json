@@ -3,7 +3,6 @@
     "id": 401752000,
     "teams": [
       {
-        "teamId": 333,
         "team": "Alabama",
         "conference": "SEC",
         "homeAway": "home",
@@ -28,7 +27,6 @@
         ]
       },
       {
-        "teamId": 2717,
         "team": "Western Carolina",
         "conference": "Southern",
         "homeAway": "away",
@@ -49,7 +47,6 @@
     "id": 401752001,
     "teams": [
       {
-        "teamId": 61,
         "team": "Georgia",
         "conference": "SEC",
         "homeAway": "home",
@@ -66,7 +63,6 @@
         ]
       },
       {
-        "teamId": 2,
         "team": "Auburn",
         "conference": "SEC",
         "homeAway": "away",

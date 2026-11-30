@@ -25,5 +25,5 @@ Tests use saved fixtures and no network:
 python -m pytest ingest/tests     # or: python3 -m unittest discover -s ingest/tests -t .
 ```
 
-The CFBD fixture is shaped from the API's documented response, not captured live.
-Check it against a real response the first time the job runs.
+The CFBD fixture is hand-written, with field names and value formats checked
+against a live 2025 week 1 response.

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from ingest import fbs
 
-# Shaped from CFBD's documented /games/players response, not captured live.
+# Hand-written; shape checked against a live 2025 week 1 /games/players response.
 GAMES = json.loads((Path(__file__).parent / "fixtures" / "cfbd_games_players.json").read_text())
 FBS_TEAMS = {"Alabama", "Georgia", "Auburn"}
 
