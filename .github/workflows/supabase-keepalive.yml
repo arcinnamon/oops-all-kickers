@@ -1,0 +1,39 @@
+name: Supabase keepalive
+
+# Free-tier Supabase projects pause after a week without activity. This calls
+# the db_now() RPC on each project once a day so neither one goes idle.
+#
+# Uses repository variables, not environment secrets: the URL and publishable
+# key are already public, and the production environment's required reviewers
+# would otherwise hold every daily run for approval.
+on:
+  schedule:
+    - cron: "17 9 * * *" # Daily 09:17 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [STAGING, PRODUCTION]
+    steps:
+      - name: Query ${{ matrix.project }} database
+        env:
+          SUPABASE_URL: ${{ vars[format('{0}_SUPABASE_URL', matrix.project)] }}
+          SUPABASE_KEY: ${{ vars[format('{0}_SUPABASE_PUBLISHABLE_KEY', matrix.project)] }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_KEY" ]; then
+            echo "::error::Set the ${{ matrix.project }}_SUPABASE_URL and ${{ matrix.project }}_SUPABASE_PUBLISHABLE_KEY repository variables."
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error --retry 3 --retry-all-errors \
+            -X POST "$SUPABASE_URL/rest/v1/rpc/db_now" \
+            -H "apikey: $SUPABASE_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{}'
+          echo
