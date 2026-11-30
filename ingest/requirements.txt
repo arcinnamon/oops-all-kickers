@@ -1,0 +1,2 @@
+# The job itself uses only the Python standard library. This is for tests.
+pytest==8.4.2
